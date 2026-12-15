@@ -1,0 +1,49 @@
+==============================================
+       COMPLETED RESCUE INCIDENTS REPORT
+==============================================
+Report Generated: 2026-12-15 21:45:54
+Total Incidents: 3
+
+----------------------------------------------
+Incident ID: INC-EB7DFB9D
+Animal Type: Bird
+Number of Animals: 2
+Condition: Injured
+Location: Colombo
+Immediate Danger: true
+Special Requirements: First Aid Kit
+Reporter Contact: 0771234567
+Priority: Critical
+Status: Completed
+Assigned Team ID: TEAM002
+----------------------------------------------
+
+----------------------------------------------
+Incident ID: INC-6F555EB9
+Animal Type: Bird
+Number of Animals: 2
+Condition: Injured
+Location: Colombo
+Immediate Danger: true
+Special Requirements: First Aid Kit
+Reporter Contact: 0771234567
+Priority: Critical
+Status: Completed
+Assigned Team ID: TEAM002
+----------------------------------------------
+
+----------------------------------------------
+Incident ID: A002
+Animal Type: Bird
+Number of Animals: 1
+Condition: Injured
+Location: Colombo
+Immediate Danger: true
+Special Requirements: None
+Reporter Contact: 0771234567
+Priority: Critical
+Status: Completed
+Assigned Team ID: TEAM002
+----------------------------------------------
+
+============== END OF REPORT ==============

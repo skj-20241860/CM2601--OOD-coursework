@@ -1,0 +1,4 @@
+TeamID,Members,AnimalCategories,RescueSkills,Equipment,Status,MaximumIncidents,CurrentIncidents
+TEAM001,Jhon;Sarah;David,Bird;Mammal,First Aid Kit;Rescue Cage,First Aid Kit;Rescue Cage,Available,3,0
+TEAM002,Jhon;Sarah;David,Bird;Mammal,Animal First Aid;Animal Handling,First Aid Kit; Rescue Cage,Available,3,2
+TEAM004,Luke;Mia;Norman,Mammal,First Aid,First Aid Kit; Surgical Tools,Available,5,0

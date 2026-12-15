@@ -1,0 +1,9 @@
+IncidentID,AnimalType,NumberOfAnimals,Condition,Location,ImmediateDanger,SpecialRequirements,ReporterContact,Priority,Status,AssignedTeamID
+INC-EB7DFB9D,Bird,2,Injured,Colombo,true,First Aid Kit,0771234567,Critical,Completed,TEAM002
+INC-A07BFEF2,Bird,1,Injured,Colombo,true,First Aid Kit,0771234567,Critical,Assigned,TEAM002
+INC-61B0DEF7,Bird,1,Injured,Colombo,true,First Aid Kit,0771234567,Critical,Pending Assignment,
+INC-034A7523,Reptile,1,Injured,Colombo,true,None,0771234567,Critical,Pending Assignment,
+INC-6F555EB9,Bird,2,Injured,Colombo,true,First Aid Kit,0771234567,Critical,Completed,TEAM002
+A001,Bird,1,Injured,Negombo,true,First Aid Kit,0771234567,Critical,Pending Assignment,
+A002,Bird,1,Injured,Colombo,true,None,0771234567,Critical,Completed,TEAM002
+A003,Bird,3,Trapped,Colombo,true,None,0771234567,Critical,In Progress,TEAM002

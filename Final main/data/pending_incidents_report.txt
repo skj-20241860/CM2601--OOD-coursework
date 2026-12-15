@@ -1,0 +1,49 @@
+==============================================
+       PENDING RESCUE INCIDENTS REPORT
+==============================================
+Report Generated: 2026-12-15 21:45:54
+Total Incidents: 3
+
+----------------------------------------------
+Incident ID: INC-61B0DEF7
+Animal Type: Bird
+Number of Animals: 1
+Condition: Injured
+Location: Colombo
+Immediate Danger: true
+Special Requirements: First Aid Kit
+Reporter Contact: 0771234567
+Priority: Critical
+Status: Pending Assignment
+Assigned Team ID: 
+----------------------------------------------
+
+----------------------------------------------
+Incident ID: INC-034A7523
+Animal Type: Reptile
+Number of Animals: 1
+Condition: Injured
+Location: Colombo
+Immediate Danger: true
+Special Requirements: None
+Reporter Contact: 0771234567
+Priority: Critical
+Status: Pending Assignment
+Assigned Team ID: 
+----------------------------------------------
+
+----------------------------------------------
+Incident ID: A001
+Animal Type: Bird
+Number of Animals: 1
+Condition: Injured
+Location: Negombo
+Immediate Danger: true
+Special Requirements: First Aid Kit
+Reporter Contact: 0771234567
+Priority: Critical
+Status: Pending Assignment
+Assigned Team ID: 
+----------------------------------------------
+
+============== END OF REPORT ==============
